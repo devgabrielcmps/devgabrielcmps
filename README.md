@@ -12,7 +12,7 @@
 ---
 
 🎓 **Sobre mim**  
-- 👨‍💻 Estudante de Engenharia da Computação — 2º período na PUC Minas  
+- 👨‍💻 Estudante de Engenharia da Computação — 3º período na PUC Minas  
 - 🧠 Técnico em Automação Industrial formado pela UFMG  
 - 📊 FullStack e DataScience 
 - 🔧 Python, C, HTML, CSS, Streamlit, CustomTkinter, Pandas, Matplotlib, Arduino
